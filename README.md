@@ -23,6 +23,7 @@ View your app in AI Studio: https://ai.studio/apps/71de2199-f9f4-4550-8cae-59365
 - The app is a static Vite frontend and should publish from the `dist` folder.
 - Use `npm run build` before deploying.
 - Netlify should publish the `dist` folder as the site root.
-- The app currently expects an API at `/api/generate-quiz`, but the frontend handles missing API by falling back to offline quiz mode.
-- If you want server-side quiz generation on Netlify, add a Netlify Function for `/api/generate-quiz`.
+- The app currently expects an API at `/api/generate-quiz`, and a Netlify Function is now provided at `netlify/functions/api.mjs`.
+- Set `GEMINI_API_KEY` in Netlify environment variables to enable server-side quiz generation.
+- Locally, `npm run dev` still uses `server.ts` for development.
 
