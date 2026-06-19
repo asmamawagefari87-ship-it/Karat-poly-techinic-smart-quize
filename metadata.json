@@ -1,0 +1,6 @@
+{
+  "name": "Karat Poly Technic College Smart Quiz Generator",
+  "description": "An AI-powered adaptive quiz generator supporting multiple choice, true/false, fill-in-the-blank, direct local storage persistence, interactive timer-based mechanics, and elegant custom HTML5 canvas performance analytics reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
