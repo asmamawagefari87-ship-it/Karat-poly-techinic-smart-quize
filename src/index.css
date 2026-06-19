@@ -62,3 +62,64 @@ input[type="range"] {
     backdrop-filter: none !important;
   }
 }
+
+/* Improve visibility for rectangular interactive elements (buttons, cards, inputs)
+   - increases contrast in dark and light modes without changing existing utility classes
+*/
+:root {
+  --rect-bg-dark: rgba(15, 23, 42, 0.9);
+  --rect-text-dark: #f8fafc;
+  --rect-border-dark: rgba(255,255,255,0.08);
+
+  --rect-bg-light: #ffffff;
+  --rect-text-light: #0f172a;
+  --rect-border-light: rgba(15,23,42,0.08);
+}
+
+/* Target common rounded rectangular interactive elements used across the app */
+.glass .rounded-xl button,
+.glass .rounded-2xl button,
+button.rounded-xl,
+button.rounded-2xl,
+button.rounded-lg,
+.grid button,
+input[type="text"],
+input[type="range"] {
+  background-color: var(--rect-bg-dark);
+  color: var(--rect-text-dark);
+  border: 1px solid var(--rect-border-dark);
+}
+
+/* Ensure inner text inherits and remains readable */
+button.rounded-xl span,
+button.rounded-2xl span,
+button.rounded-lg span {
+  color: inherit;
+}
+
+/* Visual states for selected/active options remain prominent */
+button[aria-pressed="true"],
+button:active,
+button:focus,
+.selected,
+.is-selected {
+  outline: none;
+  box-shadow: 0 6px 18px -8px rgba(59,130,246,0.6);
+}
+
+/* Light mode overrides */
+body.light-mode button.rounded-xl,
+body.light-mode button.rounded-2xl,
+body.light-mode button.rounded-lg,
+body.light-mode .glass .rounded-xl button,
+body.light-mode input[type="text"] {
+  background-color: var(--rect-bg-light);
+  color: var(--rect-text-light);
+  border: 1px solid var(--rect-border-light);
+}
+
+/* Small accessibility tweak: make placeholder text slightly darker in light mode */
+body.light-mode ::placeholder {
+  color: #94a3b8;
+}
+

@@ -561,8 +561,8 @@ export default function App() {
                             onClick={() => setDifficultyLevel(level)}
                             className={`py-3 rounded-xl font-semibold text-xs border transition-all cursor-pointer ${
                               difficultyLevel === level
-                                ? "bg-indigo-600 border-transparent text-white shadow-md shadow-indigo-500/10"
-                                : "bg-slate-900/40 dark:bg-slate-200 dark:text-slate-900 dark:border-slate-300 hover:bg-slate-800 text-slate-400"
+                                ? "bg-blue-600 border-transparent text-white shadow-md shadow-blue-500/10"
+                                : "bg-blue-900/10 dark:bg-blue-100/20 dark:text-slate-900 dark:border-blue-200/20 hover:bg-blue-800/20 text-slate-300"
                             }`}
                           >
                             {level}
